@@ -17,7 +17,7 @@ export default function ChicagoStyle() {
       <div className="grid grid-cols-[1.2fr_auto_1fr] gap-8 items-start">
         {/* Left: text */}
         <div>
-          <h2 className="text-3xl font-extrabold uppercase leading-tight tracking-wide mb-5">
+          <h2 className="text-4xl font-extrabold uppercase leading-tight tracking-wide mb-5">
             Home of the
             <br />
             Chicago-Style

@@ -12,7 +12,7 @@ export default function OwnCrust() {
       <div className="grid grid-cols-[1fr_1.2fr_1fr] gap-6 items-start">
         {/* Left: text + button */}
         <div className="pt-4">
-          <h2 className="text-2xl font-extrabold uppercase leading-tight tracking-wide mb-4">
+          <h2 className="text-3xl font-extrabold uppercase leading-tight tracking-wide mb-4">
             Went&apos;s to Own Your Own Crust Pizza Co.?
           </h2>
           <p className="text-xs text-gray-500 leading-relaxed mb-5">
@@ -38,7 +38,7 @@ export default function OwnCrust() {
 
         {/* Right: submit a request */}
         <div className="pt-4">
-          <h3 className="text-xl font-extrabold uppercase tracking-wide mb-5">
+          <h3 className="text-2xl font-extrabold uppercase tracking-wide mb-5">
             Subit a Request
           </h3>
           <div className="flex gap-3">

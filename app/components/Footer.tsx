@@ -15,7 +15,7 @@ export default function Footer() {
             height={160}
             className="object-contain"
           />
-          <h3 className="text-lg font-extrabold uppercase tracking-wide leading-tight">
+          <h3 className="text-xl font-extrabold uppercase tracking-wide leading-tight">
             Want to Place an
             <br />
             Order Now?

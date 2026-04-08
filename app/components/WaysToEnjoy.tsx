@@ -13,7 +13,7 @@ export default function WaysToEnjoy() {
   return (
     <section className="max-w-6xl mx-auto px-4 pt-4 pb-14">
       <hr className="border-gray-300 mb-6" />
-      <h2 className="text-2xl font-extrabold uppercase tracking-wide mb-8">
+      <h2 className="text-3xl font-extrabold uppercase tracking-wide mb-8">
         Ways to Enjoy
       </h2>
 
@@ -30,10 +30,10 @@ export default function WaysToEnjoy() {
           </div>
 
           {/* Community section */}
-          <div className="mt-8 flex items-start gap-4">
+          <div className="mt-8 flex items-start justify-between gap-4">
             <div>
-              <p className="text-sm text-gray-500 mb-1">@yourbrandhandle</p>
-              <h3 className="text-xl font-extrabold uppercase leading-tight tracking-wide mb-3">
+              <p className="text-sm font-bold text-black mb-1">@yourbrandhandle</p>
+              <h3 className="text-2xl font-extrabold uppercase leading-tight tracking-wide mb-3">
                 Let&apos;s Work Together
                 <br />
                 For Our Community
@@ -114,7 +114,7 @@ export default function WaysToEnjoy() {
 
           {/* Why Choose Us */}
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 mt-14">
-            <h2 className="text-lg font-extrabold uppercase tracking-wide mb-3">
+            <h2 className="text-xl font-extrabold uppercase tracking-wide mb-3">
               Why Choose Us
             </h2>
             <div className="grid grid-cols-3 grid-rows-2 gap-2">

@@ -30,7 +30,7 @@ const menuItems = [
 export default function OurMenu() {
   return (
     <section className="max-w-6xl mx-auto px-4 py-14">
-      <h2 className="text-2xl font-extrabold uppercase tracking-wide mb-10">
+      <h2 className="text-3xl font-extrabold uppercase tracking-wide mb-10">
         Our Menu
       </h2>
 
