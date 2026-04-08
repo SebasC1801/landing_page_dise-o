@@ -11,7 +11,7 @@ const features = [
 
 export default function ChicagoStyle() {
   return (
-    <section className="max-w-6xl mx-auto px-4">
+    <section className="max-w-6xl mx-auto px-4 pb-4">
       <hr className="border-gray-300 mb-12" />
 
       <div className="grid grid-cols-[1.2fr_auto_1fr] gap-8 items-start">
@@ -48,7 +48,7 @@ export default function ChicagoStyle() {
         </div>
 
         {/* Center: 3x2 icon grid */}
-        <div className="grid grid-cols-3 gap-x-6 gap-y-4 self-center">
+        <div className="grid grid-cols-3 gap-x-6 gap-y-4 self-start">
           {features.map((item) => (
             <div key={item.label + item.icon} className="flex flex-col items-center">
               <div className="w-20 h-20 mb-1.5">
@@ -68,12 +68,12 @@ export default function ChicagoStyle() {
         </div>
 
         {/* Right: image */}
-        <div className="relative w-full aspect-3/4 max-w-[330px] rounded-xl overflow-hidden justify-self-end">
+        <div className="relative w-full aspect-square max-w-[330px] rounded-xl overflow-hidden justify-self-end">
           <Image
             src="/señores_tarjetas.png"
             alt="Chicago-style pizza team"
             fill
-            className="object-cover"
+            className="object-contain object-top"
           />
         </div>
       </div>

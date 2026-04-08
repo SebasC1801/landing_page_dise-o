@@ -11,8 +11,8 @@ const whyImages = [
 
 export default function WaysToEnjoy() {
   return (
-    <section className="max-w-6xl mx-auto px-4 py-14">
-      <hr className="border-gray-300 mb-12" />
+    <section className="max-w-6xl mx-auto px-4 pt-4 pb-14">
+      <hr className="border-gray-300 mb-6" />
       <h2 className="text-2xl font-extrabold uppercase tracking-wide mb-8">
         Ways to Enjoy
       </h2>
